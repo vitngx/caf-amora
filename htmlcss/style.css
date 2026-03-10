@@ -1,0 +1,200 @@
+.cabecalho{
+    background-color: brown;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cabecalho a{
+    color: white;
+    margin-left: 15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.cabecalho a:hover{
+    cursor: pointer;
+    color: rgb(69, 10, 10);
+    transition: 0.3s ease;
+}
+
+.cabecalho h1{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body{
+    margin: 0;
+    background-color: wheat;
+}
+
+.corpo{
+    margin-left: 10px;
+}
+
+.botao{
+    background-color: brown;
+    color: white;
+    border-radius: 10px;
+}
+
+.botao:hover{
+    cursor: pointer;
+    color: rgb(69, 10, 10);
+    transition: 0.3s ease;
+}
+
+.banner{
+    height: 400px;
+    width: 700px;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+.rodape{
+    background-color: brown;
+    color: white;
+    margin-top: 10px;
+    padding: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rodape p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+}
+
+.cafeexpresso{
+    background-color: brown;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    height: 200px;
+    width: 200px;
+
+    margin: 10px;
+    margin-top: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    border: 8px solid brown;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.cafeexpresso:hover{
+    cursor: pointer;
+    border-color: rgb(208, 131, 116);
+    transition: 0.3s ease;
+}
+
+.cafeexpresso h3{
+    margin: 0;
+}
+
+.cafeexpresso p{
+    margin: 0;
+}
+
+.fotocafe{
+    margin-top: 10px;
+    height: 100px;
+    width: 150px;
+    border-radius: 10px;
+}
+
+ul{
+    list-style: none;
+}
+
+.cardapio{
+    background-color: brown;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    height: 125px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cardapio p{
+    margin: 20px;
+}
+
+.cardapio img{
+    height: 100px;
+    width: 100px;
+    border-radius: 20px;
+    margin-left: 15px;
+}
+
+.cardapio h3{
+    margin-right: 20px;
+    justify-content: end;
+}
+
+hr{
+    margin: 0;
+    background-color: wheat;
+}
+
+.titulo{
+    background-color: brown;
+    color: white;
+    margin-left: 40px;
+}
+
+.titulo h2{
+    margin: 0;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+form{
+  width: 300px;
+  margin: 50px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea{
+  padding: 8px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+
+.butao{
+  padding: 10px;
+  background-color: brown;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.butao:hover{
+  background-color: darkred;
+}
+
+.sobre{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sobre img{
+    margin: 30px;
+    margin-bottom: 75px;
+}
+
+.inicio{
+    text-align: center;
+}

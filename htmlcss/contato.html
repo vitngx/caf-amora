@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Amora</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header class="cabecalho">
+        <h1>Café Amora</h1>
+
+        <nav>
+            <a href="index.html">início</a>
+            <a href="cardapio.html">cardápio</a>
+            <a href="sobre.html">sobre</a>
+            <a href="contato.html">contato</a>
+        </nav>
+    </header>
+
+    <div class="corpo">
+        <form id="formContato">
+            <label>Nome:</label><br>
+            <input type="text" required><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" required><br><br>
+
+            <label>Mensagem:</label><br>
+            <textarea required></textarea><br><br>
+
+            <button class="butao" type="submit">Enviar</button>
+        </form>
+
+        <script>
+            document.getElementById("formContato").addEventListener("submit", function(event){
+                event.preventDefault(); 
+                alert("Mensagem enviada com sucesso!");
+            });
+        </script>
+    </div>
+
+    <footer class="rodape">
+        <p>Rua dos sonhos, 123, Peruíbe | @cafeamora_ | © </p>
+    </footer>
+    
+</body>
+</html>
